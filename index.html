@@ -244,7 +244,7 @@ p{margin:0 0 1em}
     </div>
   </div>
   <div class="wrap"><nav class="index" aria-label="Campaigns">
-    <a href="#find-your-people">Meta A/B test</a><a href="#campus-tiktok">TikTok video-view test</a><a href="#ga4-audit">GA4 traffic audit</a><a href="#tanya-qa">Live Q&amp;A invite</a><a href="#weekend-mba">CSULB Weekend MBA</a><a href="#cakebyshayeste">Cakebyshayeste</a><a href="#zara-spec">Zara spec ad</a><a href="#owala">Owala capstone</a>
+    <a href="#find-your-people">Meta A/B test</a><a href="#campus-tiktok">TikTok video-view test</a><a href="#tanya-qa">Live Q&amp;A invite</a><a href="#ga4-audit">GA4 traffic audit</a><a href="#weekend-mba">CSULB Weekend MBA</a><a href="#cakebyshayeste">Cakebyshayeste</a><a href="#zara-spec">Zara spec ad</a><a href="#owala">Owala capstone</a>
   </nav></div>
 </section>
 
@@ -509,6 +509,41 @@ p{margin:0 0 1em}
 </section>
 
 <style>
+.plat{display:flex;gap:12px;margin:22px 0 0;padding:0;list-style:none;flex-wrap:wrap}
+.plat li{display:flex;align-items:center;gap:10px;font:500 14px/1 Montserrat,var(--sans);background:rgba(255,250,244,.08);padding:8px 14px 8px 8px;border-radius:999px}
+.plat img{width:28px;height:28px;object-fit:contain;border-radius:7px}
+.cream .plat li{background:#fff;box-shadow:0 2px 10px rgba(19,41,75,.08)}
+.desc{opacity:.88;margin-top:20px;max-width:30em;font-size:16px}
+</style>
+<section class="case sec cream" id="tanya-qa">
+  <div class="wrap split mid" style="--cols:minmax(0,.75fr) minmax(0,1.25fr)">
+    <div class="txt reveal">
+      <p class="kicker">Filmadí · Event promotion</p>
+      <h2 style="margin-top:12px">Tanya Kleckner Live Q&amp;A Invitation Campaign</h2>
+      <p class="desc">Invitation creative for Filmadí’s live Q&amp;A with Los Angeles theatrical agent Tanya Kleckner of HRI Talent, built to drive installs and registrations ahead of the December 16 session.</p>
+      <ul class="plat" aria-label="Platforms">
+        <li><img src="media/img/icons/instagram.webp" alt="">Instagram</li>
+        <li><img src="media/img/icons/facebook.webp" alt="">Facebook</li>
+        <li><img src="media/img/icons/tiktok.webp" alt="">TikTok</li>
+      </ul>
+    </div>
+    <div class="vis">
+      <div class="phones three">
+        <figure class="phone fit" data-ad="ig" data-cta="Install now" data-cap="Live Q&amp;A with Tanya Kleckner · Dec 16, 6 PM PST"><div class="body"><div class="scr"><video data-auto data-silent muted loop playsinline preload="none" poster="media/video/tanya-live-qa.jpg"><source src="media/video/tanya-live-qa.mp4" type="video/mp4"></video></div></div><figcaption>Animated invite</figcaption></figure>
+        <figure class="phone" data-feedad><div class="body"><div class="scr igfeed" role="img" aria-label="Instagram feed ad from filmadi.app with ticket-style graphics announcing the live Q&amp;A with Tanya Kleckner and an Install now button">
+          <div class="fs s1"><img src="media/img/tanya-ig-post.jpg" alt=""></div>
+          <div class="hdr"><span class="av"></span><div><b>filmadi.app<i></i></b><small>Sponsored</small></div></div>
+          <div class="fcta"><span>Install now</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></div>
+          <div class="fs s2"><img src="media/img/tanya-ig-post.jpg" alt=""></div>
+          <div class="nav"><img src="media/img/tanya-ig-post.jpg" alt=""></div>
+        </div></div><figcaption>Instagram feed ad</figcaption></figure>
+        <figure class="phone fit" data-ad="ig" data-cta="Install now" data-cap="Live Q&amp;A with Tanya Kleckner · Dec 16, 6 PM PST"><div class="body"><div class="scr"><video data-auto data-silent muted loop playsinline preload="none" poster="media/video/tanya-note.jpg"><source src="media/video/tanya-note.mp4" type="video/mp4"></video></div></div><figcaption>Teaser video</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
 /* GA4 audit: a dashboard printout taped to graph paper, a third band between navy and cream */
 .ga4{background-color:#f8ebee;background-image:linear-gradient(rgba(19,41,75,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(19,41,75,.055) 1px,transparent 1px);background-size:28px 28px;color:var(--navy)}
 .ga4 .kicker{color:var(--coral2)}
@@ -556,41 +591,6 @@ p{margin:0 0 1em}
       <div><h3>What I did</h3><p>I audited 28 days of session data from Google’s Merchandise Store GA4 demo account, classified every session as valid or invalid by channel and landing page, and built a Tableau dashboard showing where the bad traffic came from.</p></div>
       <div><h3>What I found</h3><p>76,590 sessions weren’t real visits: 40,669 Googlebot render tests, 35,899 sessions with no page view recorded and 22 from an ad link with a broken tracking macro. Together they produced $0 in revenue.</p></div>
       <div><h3>Why it matters</h3><p>Fake sessions were dragging every channel metric down. With them removed, Direct’s engagement rate went from 21% to 75% and Paid Search’s from 51% to 83%. Tracking has to be fixed before any budget decision.</p></div>
-    </div>
-  </div>
-</section>
-
-<style>
-.plat{display:flex;gap:12px;margin:22px 0 0;padding:0;list-style:none;flex-wrap:wrap}
-.plat li{display:flex;align-items:center;gap:10px;font:500 14px/1 Montserrat,var(--sans);background:rgba(255,250,244,.08);padding:8px 14px 8px 8px;border-radius:999px}
-.plat img{width:28px;height:28px;object-fit:contain;border-radius:7px}
-.cream .plat li{background:#fff;box-shadow:0 2px 10px rgba(19,41,75,.08)}
-.desc{opacity:.88;margin-top:20px;max-width:30em;font-size:16px}
-</style>
-<section class="case sec cream" id="tanya-qa">
-  <div class="wrap split mid" style="--cols:minmax(0,.75fr) minmax(0,1.25fr)">
-    <div class="txt reveal">
-      <p class="kicker">Filmadí · Event promotion</p>
-      <h2 style="margin-top:12px">Tanya Kleckner Live Q&amp;A Invitation Campaign</h2>
-      <p class="desc">Invitation creative for Filmadí’s live Q&amp;A with Los Angeles theatrical agent Tanya Kleckner of HRI Talent, built to drive installs and registrations ahead of the December 16 session.</p>
-      <ul class="plat" aria-label="Platforms">
-        <li><img src="media/img/icons/instagram.webp" alt="">Instagram</li>
-        <li><img src="media/img/icons/facebook.webp" alt="">Facebook</li>
-        <li><img src="media/img/icons/tiktok.webp" alt="">TikTok</li>
-      </ul>
-    </div>
-    <div class="vis">
-      <div class="phones three">
-        <figure class="phone fit" data-ad="ig" data-cta="Install now" data-cap="Live Q&amp;A with Tanya Kleckner · Dec 16, 6 PM PST"><div class="body"><div class="scr"><video data-auto data-silent muted loop playsinline preload="none" poster="media/video/tanya-live-qa.jpg"><source src="media/video/tanya-live-qa.mp4" type="video/mp4"></video></div></div><figcaption>Animated invite</figcaption></figure>
-        <figure class="phone" data-feedad><div class="body"><div class="scr igfeed" role="img" aria-label="Instagram feed ad from filmadi.app with ticket-style graphics announcing the live Q&amp;A with Tanya Kleckner and an Install now button">
-          <div class="fs s1"><img src="media/img/tanya-ig-post.jpg" alt=""></div>
-          <div class="hdr"><span class="av"></span><div><b>filmadi.app<i></i></b><small>Sponsored</small></div></div>
-          <div class="fcta"><span>Install now</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></div>
-          <div class="fs s2"><img src="media/img/tanya-ig-post.jpg" alt=""></div>
-          <div class="nav"><img src="media/img/tanya-ig-post.jpg" alt=""></div>
-        </div></div><figcaption>Instagram feed ad</figcaption></figure>
-        <figure class="phone fit" data-ad="ig" data-cta="Install now" data-cap="Live Q&amp;A with Tanya Kleckner · Dec 16, 6 PM PST"><div class="body"><div class="scr"><video data-auto data-silent muted loop playsinline preload="none" poster="media/video/tanya-note.jpg"><source src="media/video/tanya-note.mp4" type="video/mp4"></video></div></div><figcaption>Teaser video</figcaption></figure>
-      </div>
     </div>
   </div>
 </section>

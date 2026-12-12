@@ -244,7 +244,7 @@ p{margin:0 0 1em}
     </div>
   </div>
   <div class="wrap"><nav class="index" aria-label="Campaigns">
-    <a href="#find-your-people">Meta A/B test</a><a href="#campus-tiktok">TikTok video-view test</a><a href="#tanya-qa">Live Q&amp;A invite</a><a href="#weekend-mba">CSULB Weekend MBA</a><a href="#cakebyshayeste">Cakebyshayeste</a><a href="#zara-spec">Zara spec ad</a><a href="#owala">Owala capstone</a>
+    <a href="#find-your-people">Meta A/B test</a><a href="#campus-tiktok">TikTok video-view test</a><a href="#ga4-audit">GA4 traffic audit</a><a href="#tanya-qa">Live Q&amp;A invite</a><a href="#weekend-mba">CSULB Weekend MBA</a><a href="#cakebyshayeste">Cakebyshayeste</a><a href="#zara-spec">Zara spec ad</a><a href="#owala">Owala capstone</a>
   </nav></div>
 </section>
 
@@ -504,6 +504,58 @@ p{margin:0 0 1em}
           <figure class="phone" data-ad="tt" data-cta="Download" data-cap="Actors, welcome to Filmadí, the film industry network"><div class="body"><div class="scr"><video data-auto muted loop playsinline preload="none" poster="media/video/tiktok-actor-intro.jpg"><source src="media/video/tiktok-actor-intro.mp4" type="video/mp4"></video></div></div><figcaption>Intro for actors</figcaption></figure>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<style>
+/* GA4 audit: a dashboard printout taped to graph paper, a third band between navy and cream */
+.ga4{background-color:#f8ebee;background-image:linear-gradient(rgba(19,41,75,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(19,41,75,.055) 1px,transparent 1px);background-size:28px 28px;color:var(--navy)}
+.ga4 .kicker{color:var(--coral2)}
+.ga4 .ga4hd{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,4vw,64px);align-items:end}
+.ga4 .ga4hd .kpis{margin:0}
+.ga4 .tags{margin-bottom:0}
+.ga4 .sheet{position:relative;margin:clamp(40px,5vw,64px) 0 0}
+.ga4 .sheet button{display:block;width:100%;padding:clamp(8px,1.2vw,16px);border:0;background:#fff;cursor:zoom-in;box-shadow:0 24px 46px rgba(19,41,75,.2);transform:rotate(-.6deg);transition:transform .25s}
+.ga4 .sheet button:hover{transform:rotate(0) translateY(-4px)}
+.ga4 .sheet img.s{display:block;width:100%;height:auto}
+.ga4 .sheet .tape{position:absolute;z-index:1;top:-18px;width:120px;opacity:.92;pointer-events:none}
+.ga4 .sheet .tape.l{left:-30px;transform:rotate(-32deg)}
+.ga4 .sheet .tape.r{right:-30px;transform:rotate(34deg)}
+.ga4 .sheet figcaption{display:flex;justify-content:space-between;align-items:center;gap:14px 24px;flex-wrap:wrap;margin-top:22px;font:600 14px/1.3 Montserrat,var(--sans)}
+.ga4 .sheet figcaption span{display:block;font-weight:500;font-size:12.5px;color:var(--muted);margin-top:4px}
+.ga4 .sheet figcaption .btn{min-height:42px;font-size:14px}
+.ga4out{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3.5vw,48px);margin-top:clamp(40px,5vw,60px);padding-top:clamp(28px,3.5vw,40px);border-top:1px solid var(--line)}
+.ga4out h3{font-size:24px;margin-bottom:10px}
+.ga4out p{margin:0;font-size:16px;line-height:1.6}
+@media(max-width:1000px){.ga4 .ga4hd{grid-template-columns:1fr;align-items:start}}
+@media(max-width:900px){.ga4out{grid-template-columns:1fr}}
+@media(max-width:620px){.ga4 .sheet .tape{width:84px;top:-12px}.ga4 .sheet .tape.l{left:-14px}.ga4 .sheet .tape.r{right:-14px}}
+</style>
+<section class="case ga4 sec" id="ga4-audit">
+  <div class="wrap">
+    <div class="ga4hd">
+      <div class="txt reveal">
+        <p class="kicker">Analytics · GA4 + Tableau</p>
+        <h2 style="margin-top:12px">GA4 Traffic Quality Audit</h2>
+        <p class="tags">Google Merchandise Store demo property · Jul 15 – Aug 11, 2026 · Self-directed analysis</p>
+      </div>
+      <div class="kpis reveal">
+        <div class="kpi"><b>59%</b><span>of 129,038 sessions were not real visitors</span></div>
+        <div class="kpi"><b>$0</b><span>revenue from the 76,590 invalid sessions</span></div>
+        <div class="kpi"><b>3</b><span>tracking issues found behind the bad traffic</span></div>
+      </div>
+    </div>
+    <figure class="sheet reveal">
+      <img class="tape l" src="media/img/tape.webp" alt="">
+      <img class="tape r" src="media/img/tape.webp" alt="">
+      <button type="button" data-zoom="media/img/ga4-dashboard.webp" aria-label="Enlarge the GA4 traffic quality dashboard"><img class="s" src="media/img/ga4-dashboard.webp" width="1568" height="688" loading="lazy" alt="Tableau dashboard for the GA4 audit: sessions split into invalid and valid traffic, invalid sessions by cause (Googlebot render tests, no page_view recorded, a broken ad tracking macro), sessions by channel, engagement rate and engagement time by channel, and the engagement gap between invalid and valid traffic"></button>
+      <figcaption><div>My Tableau dashboard<span>Click to enlarge · built from the GA4 demo account</span></div><a class="btn" href="https://public.tableau.com/app/profile/aysan.rashidi/viz/GA4_Demo_Analysis/Dashboard1" target="_blank" rel="noopener">Explore it on Tableau Public</a></figcaption>
+    </figure>
+    <div class="ga4out reveal">
+      <div><h3>What I did</h3><p>I audited 28 days of session data from Google’s Merchandise Store GA4 demo account, classified every session as valid or invalid by channel and landing page, and built a Tableau dashboard showing where the bad traffic came from.</p></div>
+      <div><h3>What I found</h3><p>76,590 sessions weren’t real visits: 40,669 Googlebot render tests, 35,899 sessions with no page view recorded and 22 from an ad link with a broken tracking macro. Together they produced $0 in revenue.</p></div>
+      <div><h3>Why it matters</h3><p>Fake sessions were dragging every channel metric down. With them removed, Direct’s engagement rate went from 21% to 75% and Paid Search’s from 51% to 83%. Tracking has to be fixed before any budget decision.</p></div>
     </div>
   </div>
 </section>
